@@ -1,14 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:plantshop_app/getx_app/app.dart';
+import 'package:plantshop_app/singleton_app/app.dart';
 
 import 'pages/home_page.dart';
 
 void main() {
-  int x = 0;
+  int x = 2;
   switch (x) {
     case 0:
       runApp(const GexDemoApp());
+      break;
+    case 1:
+      runApp(const MyApp());
+      break;
+    case 2:
+      runApp(const SingletonApp());
       break;
     default:
       runApp(const MyApp());

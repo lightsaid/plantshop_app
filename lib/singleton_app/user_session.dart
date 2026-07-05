@@ -5,7 +5,7 @@ class UserSession {
   /** 
    * NOTE:
    * 在dart中  UserSession._()、UserSession._internal()、UserSession._private()、UserSession._xxx()等
-   * 其实都是dart语法中的私有命名构造函数，当定义了私有构造函数，dart就不会默认生成UserSession()构造函数了。
+   * 其实都是dart语法中的私有命名构造函数，当定义了私有构造函数，dart就不会默认执行UserSession()构造函数了。
    * 
    * 比如常见的 ClassName.fromJson(json) 也是命名构造函数，从json数据构建一个实例
    */

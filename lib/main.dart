@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:plantshop_app/chestnuts_app/app.dart';
 import 'package:plantshop_app/getx_app/app.dart';
 import 'package:plantshop_app/singleton_app/app.dart';
 
 import 'pages/home_page.dart';
 
 void main() {
-  int x = 2;
+  int x = 3;
   switch (x) {
     case 0:
       runApp(const GexDemoApp());
@@ -16,6 +17,9 @@ void main() {
       break;
     case 2:
       runApp(const SingletonApp());
+      break;
+    case 3:
+      runApp(const ChestnutsApp());
       break;
     default:
       runApp(const MyApp());

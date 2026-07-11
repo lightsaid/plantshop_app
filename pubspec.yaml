@@ -36,6 +36,10 @@ dependencies:
   flutter_iconly: ^1.0.2
   google_fonts: ^6.2.0
   timelines: ^0.1.0
+  dio: ^5.10.0 # 网络请求库
+  internet_connection_checker: ^3.0.1 # 网络检查
+  shared_preferences: ^2.5.3 # 轻量级本地键值存储，简单、跨平台、适合保存少量配置数据。Flutter 官方维护。
+  path_provider: ^2.1.5
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -71,6 +75,7 @@ flutter:
   assets:
     - assets/
     - assets/services/
+    - assets/postcast/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
